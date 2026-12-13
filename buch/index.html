@@ -115,6 +115,7 @@ a:hover .more-link::after{transform:translateX(4px)}
 .ed img{width:110px;box-shadow:0 8px 20px rgba(24,35,46,.15)}
 .ed .tile-title{margin:0 0 6px}
 .bookcard{max-width:720px}
+.bookcard+.bookcard{margin-top:16px}
 /* photo strip */
 .strip{padding-top:8px;border-top:none;background:var(--paper)}
 .strip-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:22px;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:0 22px 6px;scrollbar-width:none}
@@ -122,6 +123,25 @@ a:hover .more-link::after{transform:translateX(4px)}
 .strip figure{flex:0 0 70%;scroll-snap-align:start}
 .strip img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:2px;background:var(--mint)}
 .strip figcaption{margin-top:10px;font-size:12px;letter-spacing:.04em;color:var(--muted);line-height:1.5}
+/* press shelf (dark band) */
+.sec.press{background:#0E1B28;color:#E9EEF2;border-top:none;padding:56px 0 48px}
+.press .sec-h{color:#fff;margin-bottom:6px}
+.press-head{margin-bottom:28px}
+.outlets{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8FA3B3}
+.shelf{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:22px;margin:0 -22px;padding:4px 22px 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.shelf::-webkit-scrollbar{display:none}
+.pc{flex:0 0 72%;scroll-snap-align:start;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.pc-img{position:relative;border-radius:14px;overflow:hidden;background:#1a2a3a;aspect-ratio:3/4;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.pc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+a.pc:hover .pc-img img{transform:scale(1.04)}
+.pc-play{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.pc-play::after{content:'';position:absolute;left:16px;top:12px;border-left:12px solid #0E1B28;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.pc-k{margin-top:16px;font-size:10.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#7FB8B0}
+.pc-t{margin-top:6px;font-family:var(--serif);font-size:21px;line-height:1.22;color:#fff}
+.pc-n{margin-top:6px;font-size:13px;font-weight:300;color:#A9B6C1}
+.pc-l{margin-top:10px;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#C9B48F}
+.pc-l::after{content:' \2192'}
+.sec.press + .sec{border-top:none}
 /* timeline */
 .tl{list-style:none;border-left:1px solid var(--line);margin-left:4px}
 .tl li{position:relative;padding:0 0 34px 24px}
@@ -171,6 +191,9 @@ footer a:hover{color:var(--navy)}
   .duo{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:start;gap:40px}
   .feat{grid-template-columns:auto 1fr}
   .cols{grid-template-columns:1fr 1fr;gap:56px}
+  .sec.press{padding:88px 0 80px}
+  .shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;overflow:visible;margin:0;padding:0}
+  .pc{flex:none}
   .strip{padding-top:20px}
   .sec.press{padding-bottom:44px}
   .strip-row{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 20px;overflow:visible;margin:0;padding:0}
@@ -269,7 +292,7 @@ footer a:hover{color:var(--navy)}
 
 <section class="sec"><div class="wrap">
   <h2 class="sec-h">Der Autor</h2>
-  <p class="bio" style="max-width:40em">Robin Loths hat in Asunci&oacute;n als Makler gearbeitet, als Gr&uuml;nder von Park Lofts f&uuml;nf Apartmentkomplexe entwickelt und Wohnungen auf eigene Rechnung gekauft, vermietet und verkauft. &Uuml;ber seine Projekte berichteten u.&nbsp;a. <a href="https://www.forbes.com.py/especiales/park-lofts-marca-nuevo-hito-real-estate-local-ambicioso-proyecto-us-10-millones-n75403" target="_blank" rel="noopener noreferrer">Forbes Paraguay</a> und <a href="https://issuu.com/editorialdenegocios.com/docs/5dx20feb2024" target="_blank" rel="noopener noreferrer">5D&Iacute;AS</a>.</p>
+  <p class="bio" style="max-width:40em">Robin Loths hat in Asunci&oacute;n als Makler gearbeitet, als Gr&uuml;nder von Park Lofts f&uuml;nf Apartmentkomplexe entwickelt und Wohnungen auf eigene Rechnung gekauft, vermietet und verkauft. &Uuml;ber seine Projekte berichteten u.&nbsp;a. <a href="https://www.forbes.com.py/especiales/park-lofts-marca-nuevo-hito-real-estate-local-ambicioso-proyecto-us-10-millones-n75403" target="_blank" rel="noopener noreferrer">Forbes Paraguay</a> und <a href="https://5dias.com.py/article/robin-loths-el-mercado-inmobiliario-paraguayo-ofrece-rendimientos-atractivos" target="_blank" rel="noopener noreferrer">5D&Iacute;AS</a>.</p>
 </div></section>
 
 <section class="sec"><div class="wrap">
