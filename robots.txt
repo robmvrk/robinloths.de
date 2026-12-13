@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://robinloths.de/sitemap.xml
+Sitemap: https://stuttgartcapital.org/sitemap.xml
